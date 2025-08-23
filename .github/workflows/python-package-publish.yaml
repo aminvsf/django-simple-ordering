@@ -29,6 +29,8 @@ jobs:
 
   release-build:
     runs-on: ubuntu-${{ vars.UBUNTU_VERSION }}
+    needs:
+      - unit-tests
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
