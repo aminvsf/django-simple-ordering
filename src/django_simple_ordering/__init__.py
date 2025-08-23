@@ -2,7 +2,7 @@
 Simple Integer-based Ordering for Django Models
 """
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 
 from .admin import SimpleOrderingModelAdminMixin
 
