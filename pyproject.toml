@@ -26,3 +26,6 @@ test = [
 [project.urls]
 Homepage = "https://github.com/aminvsf/django-simple-ordering"
 Issues = "https://github.com/aminvsf/django-simple-ordering/issues"
+
+[tool.setuptools]
+include-package-data = true
