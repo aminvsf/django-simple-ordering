@@ -1,6 +1,6 @@
 [project]
 name = "django-simple-ordering"
-version = "1.0.0"
+version = "1.0.1"
 authors = [
     { name = "Amin Vassefpoor", email = "aminvassefpoor@gmail.com" },
 ]
