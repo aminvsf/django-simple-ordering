@@ -25,7 +25,7 @@ jobs:
 
       - name: Run unit tests
         run: |
-          python manage.py test
+          cd tests && python manage.py test
 
   release-build:
     runs-on: ubuntu-${{ vars.UBUNTU_VERSION }}
